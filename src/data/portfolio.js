@@ -17,8 +17,8 @@ export const profile = {
   description:
     'I develop end-to-end web applications, from designing responsive React interfaces to building Python and Node.js backends, REST APIs, and database integrations. I also work with AWS deployment and explore cybersecurity to understand how digital systems can be made more secure. I enjoy learning new technologies, solving real-world problems, and building simple, reliable products that people find easy to use.',
   /** Picture beside the introduction. The file lives in /public. */
-  heroImage: '/hero-girl-cutout.webp',
-  resume: '/Dharshini_Sivakumar_Resume.pdf',
+  heroImage: `${import.meta.env.BASE_URL}hero-girl-cutout.webp`,
+  resume: `${import.meta.env.BASE_URL}Dharshini_Sivakumar_Resume.pdf`,
   email: 'dharshinis874@gmail.com',
   github: 'https://github.com/dharshini-31',
   githubLabel: 'github.com/dharshini-31',

@@ -29,9 +29,6 @@ Everything personal lives in **`src/data/portfolio.js`**: profile, timeline, ski
 
 ## Deploy
 
-It's a static site, so any static host works:
+Every push to `main` builds the site and publishes it to GitHub Pages at https://dharshini-31.github.io/Portfolio/ (`.github/workflows/deploy.yml`). The repository needs Settings → Pages → Source set to **GitHub Actions**.
 
-- **Vercel / Netlify**: import the repo. Build command `npm run build`, output directory `dist`.
-- **GitHub Pages**: build, then publish `dist/` (set `base` in `vite.config.js` if serving from a sub-path).
-
-After deploying, add your live URL as `og:url` in `index.html` and a 1200×630 `og:image` for link previews.
+If the repository is renamed or the site moves to another host, change `base` in `vite.config.js` (`/` for a site at the root of a domain) and `og:url` in `index.html`.
