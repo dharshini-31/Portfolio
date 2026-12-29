@@ -1,0 +1,26 @@
+.more__head { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { min-height: 42px; padding: 0 17px; font-size: 0.9375rem; font-weight: 500; border-radius: 99px; background: var(--mint); color: #0f2f23; transition: background 0.2s; }
+.filters button:hover { background: #b6ecd2; } .filters button[aria-pressed='true'] { background: var(--ink); color: #fff; }
+.arrows { display: flex; gap: 8px; margin-left: auto; }
+.arrows button { display: grid; place-items: center; width: 46px; height: 46px; font-size: 1.25rem; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 50%; transition: background 0.2s, color 0.2s; }
+.arrows button:hover:enabled { background: var(--ink); color: #fff; } .arrows button:disabled { opacity: 0.35; cursor: default; }
+
+.track { --w: min(372px, 84vw); position: relative; display: flex; align-items: stretch; gap: 10px; padding: 34px calc(50% - var(--w) / 2) 44px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.track::-webkit-scrollbar { display: none; }
+/* keyboard focus shows on the centred card, not as a box around the whole row */
+.track:focus-visible { outline: none; } .track:focus-visible .pcard.is-focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), 0 28px 48px -30px rgb(10 30 22 / 0.55); }
+.pcard { flex: 0 0 var(--w); display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 26px; font-size: 0.9375rem; line-height: 1.55; scroll-snap-align: center; border: 1.5px solid transparent; border-radius: 26px; transform: scale(0.92); transition: transform 0.5s var(--out), border-color 0.3s, box-shadow 0.5s; }
+.pcard:not(.is-focus) { cursor: pointer; }
+.pcard.is-focus { transform: scale(1.03); border-color: var(--ink); box-shadow: 0 28px 48px -30px rgb(10 30 22 / 0.55); }
+.pcard__cat { font: 500 0.8125rem/1.4 var(--mono); }
+.pcard__head { display: flex; align-items: flex-start; gap: 10px; width: 100%; }
+.pcard h3 { flex: 1; min-width: 0; padding-top: 6px; color: inherit; font: 600 1.375rem/1.25 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
+.pcard__head a { flex: none; display: grid; place-items: center; width: 42px; height: 42px; color: var(--bg); background: var(--fg); border-radius: 50%; transition: transform 0.25s var(--out); }
+.pcard__head a:hover { transform: scale(1.1); } .pcard__head a:focus-visible { border-radius: 50%; } .pcard__head svg { width: 21px; height: 21px; }
+.pcard__sub { margin-top: -4px; font-weight: 600; }
+.pcard__award { display: flex; gap: 8px; padding: 6px 12px; font-size: 0.875rem; font-weight: 550; color: var(--bg); background: var(--fg); border-radius: 10px; } .pcard__award svg { width: 16px; height: 16px; margin-top: 3px; }
+.pcard__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 12px; }
+.pcard__tags li { padding: 4px 12px; font-size: 0.8125rem; font-weight: 500; border: 1px solid color-mix(in srgb, var(--fg) 45%, transparent); border-radius: 99px; }
+
+@media (max-width: 760px) { .arrows { margin-left: 0; } }

@@ -1,0 +1,10 @@
+node_modules
+dist
+.impeccable/review
+.impeccable/config.local.json
+
+# local design notes and backups
+.impeccable
+DESIGN.md
+PRODUCT.md
+/Dharshini_Sivakumar_Resume.pdf

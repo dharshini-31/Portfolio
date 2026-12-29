@@ -1,0 +1,21 @@
+/* Prizes and certificates: a 3D disc; the chosen piece slides out and opens in the list beside it. */
+.disc { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 4vw, 72px); margin-top: 12px; }
+.disc__art { justify-self: center; width: 100%; max-width: 800px; overflow: visible; filter: drop-shadow(0 26px 22px rgb(12 40 30 / 0.22)); }
+.disc__piece { color: #10211a; cursor: pointer; transition: transform 0.45s var(--out); }
+.disc__top { fill: var(--c); transition: fill 0.2s; } .disc__piece:hover .disc__top { fill: color-mix(in srgb, var(--c) 82%, #fff); }
+.disc__side { fill: color-mix(in srgb, var(--c) 68%, #000); }
+.disc text { font: 600 25px var(--display); fill: currentColor; }
+
+.disc__tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.disc__tabs button { min-height: 44px; padding: 0 17px; font-weight: 550; border: 1.5px solid var(--line); border-radius: 99px; }
+.disc__tabs button:hover { border-color: var(--accent); } .disc__tabs [aria-pressed='true'] { color: var(--ink); background: var(--c); border-color: transparent; }
+
+/* room for the longest group, so the tabs stay put when the group changes */
+.disc__list { display: grid; align-content: start; gap: 4px; min-height: 350px; }
+.disc__list li { color: var(--ink); border-radius: 18px; transition: background 0.3s; } .disc__list li:not(.is-on):hover { background: #f1f6f3; } .disc__list .is-on { background: var(--c); }
+.disc__list button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 54px; padding: 11px 20px; font: 600 1.125rem/1.3 var(--display); color: inherit; text-align: left; border-radius: 18px; }
+.disc__list b { font-weight: 600; } .disc__list li > div { padding: 0 20px 16px; } .disc__list p { color: #1b2c25; } .disc__list .link { color: var(--ink); }
+/* the focus outline goes round the whole row, not across its description */
+.disc__list button:focus-visible { outline: none; } .disc__list li:has(button:focus-visible) { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+@media (max-width: 960px) { .disc { grid-template-columns: minmax(0, 1fr); gap: 20px; } .disc__art { max-width: 600px; } .disc__list { min-height: 0; } }

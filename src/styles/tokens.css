@@ -1,0 +1,31 @@
+:root {
+  --white: #ffffff;
+  --line: #dce6e0;
+  --line-2: #b9c9c0;
+  --ink: #0f1f19;
+  --text: #46584f;
+  --accent: #0b7a52;
+  --red: #b42318;
+
+  /* full-colour surfaces */
+  --green: #35cf93;
+  --forest: #12402f;
+  --coral: #fa7f58;
+  --peach: #ffc9b3;
+  --sun: #ffd15c;
+  --mint: #daf5e7;
+
+  /* dark sections */
+  --night: #0b1411;
+  --on-dark: #b5c8be;
+
+  --display: 'Funnel Display Variable', 'Segoe UI', system-ui, sans-serif;
+  --font: 'Geist Variable', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --gut: clamp(20px, calc(7.6vw - 16px), 132px);
+  --wrap: 1920px;
+  --sec: clamp(72px, 8.5vw, 124px);
+  --nav-h: 68px;
+  --r: 12px;
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+}
